@@ -1,4 +1,5 @@
 This is the code I made - John
+
     #include "Adafruit_FONA.h"
     #define FONA_RX 2
     #define FONA_TX 3
