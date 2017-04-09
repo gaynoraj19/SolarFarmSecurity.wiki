@@ -8,5 +8,11 @@ To preserve code accross Arduino power on/off cycles (i.e. to prevent connecting
 <http://dangerousprototypes.com/blog/2012/02/22/bootdrive-load-arduino-sketches-from-a-sd-card/>
 ### Bootloader using uMMC
 <http://home.roguerobotics.com/code/bootloader_using_ummc>
-
+### Random
+http://baldwisdom.com/bootdrive/
 # Wireless Antenna Resources
+
+# Ethernet Shield Resources
+
+## Official Arduino Ethernet Site
+<https://www.arduino.cc/en/Main/ArduinoEthernetShield>
