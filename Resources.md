@@ -6,3 +6,5 @@
 ## Bootloader using uMMC
 <http://home.roguerobotics.com/code/bootloader_using_ummc>
 
+## Installing an Arduino Bootloader using an AVR programmer
+<https://learn.sparkfun.com/tutorials/installing-an-arduino-bootloader>
