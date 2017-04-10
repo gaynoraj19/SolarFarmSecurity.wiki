@@ -14,5 +14,9 @@ http://baldwisdom.com/bootdrive/
 
 # Ethernet Shield Resources
 
+##2boots
+<https://github.com/thseiler/embedded/tree/master/avr/2boots>
+<https://forum.arduino.cc/index.php?topic=99837.60>
+
 ## Official Arduino Ethernet Site
 <https://www.arduino.cc/en/Main/ArduinoEthernetShield>
